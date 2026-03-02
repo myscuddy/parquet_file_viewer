@@ -1,0 +1,21 @@
+{
+  "catalog": "iceberg_catalog",
+  "db": "default",
+  "catalog_type": "hadoop",
+  "warehouse-old": "file:///home/sudhir/Documents/Code/parquet_file_viewer/warehouse",
+  "warehouse": "s3a://my-bucket/iceberg-warehouse", 
+  "iceberg_package-old": "org.apache.iceberg:iceberg-spark-runtime-3.5_2.12:1.2.2", 
+  "iceberg_package": "org.apache.iceberg:iceberg-spark-runtime-3.5_2.13:1.9.2",
+  "spark.jars.packages": "org.apache.iceberg:iceberg-spark-runtime-3.5_2.12:1.5.0,org.apache.hadoop:hadoop-aws:3.3.4" ,
+
+  "spark.sql.catalog.iceberg_catalog": "org.apache.iceberg.spark.SparkCatalog",
+  "spark.sql.catalog.iceberg_catalog.catalog-type": "hadoop",
+  "spark.sql.catalog.iceberg_catalog.warehouse": "s3a://my-bucket/iceberg-warehouse",
+
+  "fs.s3a.endpoint": "http://127.0.0.1:9000",
+  "fs.s3a.access.key": "minioadmin",
+  "fs.s3a.secret.key": "minioadmin",
+  "fs.s3a.path.style.access": "true",
+  "fs.s3a.impl": "org.apache.hadoop.fs.s3a.S3AFileSystem",
+  "fs.s3a.connection.ssl.enabled": "false"
+}
